@@ -6,10 +6,16 @@ export default defineConfig({
   testDir: "./tests",
   timeout: 30000,
   expect: { timeout: 5000 },
+  retries: 1,
   fullyParallel: false,
-  reporter: "html",
+  reporter: [
+    ["html", {}],
+    ["list", {}],
+    ["reporting-labs", { open: 'always' }],
+  ],
   use: {
     baseURL: BASE_URL,
+    headless: false,
     screenshot: "only-on-failure",
     video: "retain-on-failure",
   },

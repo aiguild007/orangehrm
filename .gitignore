@@ -7,3 +7,6 @@ playwright/.cache/
 .playwright-cli/
 .env
 .env.*
+.claude/scheduled_tasks.lock
+reporting-labs/
+reporting-labs.history.json
